@@ -1,28 +1,32 @@
 <?xml version="1.0"?>
 <PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
 
-    <Id>todo-github-user/project-name</Id>
-    <GroupId>todo-github-user/project-name</GroupId>
+    <Id>se-dotnet-compat</Id>
+    <GroupId>se-dotnet-compat</GroupId>
+    <RepoId>viktor-ferenczi/se-dotnet-compat</RepoId>
 
-    <FriendlyName>TODO DotNetCompat</FriendlyName>
-    <Author>TODO Author Name</Author>
+    <FriendlyName>DotNetCompat</FriendlyName>
+    <Author>Viktor</Author>
 
-    <Tooltip>TODO Short description</Tooltip>
-    <Description>TODO Long description, multiple lines.
-
-FriendlyName: How your plugin will show up in the Plugins list.
-
-This text is shown on the right side in the plugin details panel in a scrollable text box.
-
-You can use links here, players can click on them! For example, add a Discord invite.
-
-Only source code in the Directory entries listed in SourceDirectories is compiled. Exclude any test projects or similar.
-    </Description>
+    <Tooltip>Compatibility with .NET 8.0</Tooltip>
+    <Description>Support plugin for Pulsar to run the game on .NET 8.0.
+        
+Do NOT add this plugin manually, it won't work.
+It is added by Pulsar automatically on demand.
+</Description>
 
     <SourceDirectories>
         <Directory>ClientPlugin</Directory>
     </SourceDirectories>
 
-    <Commit>TODO Git commit hash</Commit>
+	<NuGetReferences>
+		<PackageReference Include="System.Management" Version="4.5.0" />
+	</NuGetReferences>	
+
+    <Runtimes>NETCoreApp</Runtimes>
+
+    <Hidden>true</Hidden>
+    
+    <Commit>TODO</Commit>
 
 </PluginData>
