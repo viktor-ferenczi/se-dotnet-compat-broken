@@ -14,6 +14,10 @@
         <Directory>ClientPlugin</Directory>
     </SourceDirectories>
 
+	<NuGetReferences>
+		<PackageReference Include="System.Management" Version="4.5.0" />
+	</NuGetReferences>	
+
     <Runtimes>NETCoreApp</Runtimes>
     
     <Commit>TODO</Commit>

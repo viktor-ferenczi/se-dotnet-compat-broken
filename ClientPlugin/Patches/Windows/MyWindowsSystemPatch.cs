@@ -2,7 +2,7 @@ using System;
 using HarmonyLib;
 using VRage.Platform.Windows.Sys;
 
-namespace ClientPlugin.Patches.System;
+namespace ClientPlugin.Patches.Windows;
 
 [HarmonyPatch(typeof(MyWindowsSystem))]
 public static class MyWindowsSystemPatch

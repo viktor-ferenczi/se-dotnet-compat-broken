@@ -71,6 +71,14 @@
             <HintPath>$(Bin64)\HavokWrapper.dll</HintPath>
             <Private>False</Private>
         </Reference>
+        <Reference Include="Microsoft.CodeAnalysis">
+            <HintPath>$(Bin64)\Microsoft.CodeAnalysis.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="Microsoft.CodeAnalysis.CSharp">
+            <HintPath>$(Bin64)\Microsoft.CodeAnalysis.CSharp.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
         <Reference Include="RecastDetourWrapper, Version=0.1.1.0, Culture=neutral, PublicKeyToken=null">
             <HintPath>$(Bin64)\RecastDetourWrapper.dll</HintPath>
             <Private>False</Private>
@@ -208,14 +216,8 @@
             <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
             <PrivateAssets>all</PrivateAssets>
         </PackageReference>
-        <PackageReference Include="Microsoft.CodeAnalysis" Version="4.11.0"/>
-        <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="4.11.0"/>
         <PackageReference Include="Mono.Cecil" Version="0.11.6"/>
-        <PackageReference Include="System.Buffers" Version="4.5.1"/>
-        <PackageReference Include="System.Collections.Immutable" Version="8.0.0"/>
-        <PackageReference Include="System.ComponentModel.Annotations" Version="4.6.0"/>
-        <PackageReference Include="System.Memory" Version="4.5.5"/>
-        <PackageReference Include="System.Runtime.CompilerServices.Unsafe" Version="6.0.0"/>
+        <PackageReference Include="System.Management" Version="4.5.0" />
     </ItemGroup>
 
     <PropertyGroup>
