@@ -67,6 +67,9 @@ public static class Preloader
         Harmony.DEBUG = true;
 #endif
 
+        // Fixes runtime loading the Keen version in some cases by initializing it explicitly
+        Assembly.Load("System.Collections.Immutable");
+        
         // Override game DLLs with the versions added as NuGet dependency by this plugin
         string[] dlls = [
             "System.Management",
