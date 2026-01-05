@@ -67,6 +67,16 @@ public static class Preloader
         Harmony.DEBUG = true;
 #endif
 
+        // Override game DLLs with the versions added as NuGet dependency by this plugin
+        string[] dlls = [
+            "System.Management",
+        ];
+        AppDomain.CurrentDomain.AssemblyResolve += (sender, args) =>
+        {
+            var targetName = new AssemblyName(args.Name).Name;
+            return dlls.Contains(targetName) ? Assembly.Load(targetName) : null;
+        };
+        
         var harmony = new Harmony("DotNetCompat");
         harmony.PatchAll(Assembly.GetExecutingAssembly());
     }
