@@ -8,7 +8,11 @@
     <Author>Viktor</Author>
 
     <Tooltip>Compatibility with .NET 8.0</Tooltip>
-    <Description>Support plugin for Pulsar to run the game on .NET 8.0.</Description>
+    <Description>Support plugin for Pulsar to run the game on .NET 8.0.
+        
+Do NOT add this plugin manually, it won't work.
+It is added by Pulsar automatically on demand.
+</Description>
 
     <SourceDirectories>
         <Directory>ClientPlugin</Directory>
@@ -19,6 +23,8 @@
 	</NuGetReferences>	
 
     <Runtimes>NETCoreApp</Runtimes>
+
+    <Hidden>true</Hidden>
     
     <Commit>TODO</Commit>
 
