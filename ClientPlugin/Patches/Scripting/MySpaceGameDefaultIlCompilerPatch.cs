@@ -25,6 +25,7 @@ using VRageMath;
 
 namespace ClientPlugin.Patches.Scripting;
 
+[HarmonyPatchCategory("Finish")]
 [HarmonyPatch(typeof(MySpaceGameDefaultIlCompiler))]
 public static class MySpaceGameDefaultIlCompilerPatch
 {

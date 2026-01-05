@@ -3,6 +3,7 @@ using VRage.Render11.RenderContext;
 
 namespace ClientPlugin.Patches.NullSafety;
 
+[HarmonyPatchCategory("Init")]
 [HarmonyPatch(typeof(MyRenderContextStatistics))]
 // ReSharper disable once UnusedType.Global
 public static class MyRenderContextStatisticsPatch

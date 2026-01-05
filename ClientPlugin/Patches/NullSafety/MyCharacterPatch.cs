@@ -4,6 +4,7 @@ using Sandbox.Game.Entities.Character;
 
 namespace ClientPlugin.Patches.NullSafety;
 
+[HarmonyPatchCategory("Init")]
 [HarmonyPatch(typeof(MyCharacter))]
 // ReSharper disable once UnusedType.Global
 public static class MyCharacterPatch

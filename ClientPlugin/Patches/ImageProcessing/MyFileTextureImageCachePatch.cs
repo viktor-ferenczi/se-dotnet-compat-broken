@@ -5,6 +5,7 @@ using VRage.Render11.Resources;
 
 namespace ClientPlugin.Patches.ImageProcessing;
 
+[HarmonyPatchCategory("Init")]
 [HarmonyPatch(typeof(MyFileTextureImageCache))]
 // ReSharper disable once UnusedType.Global
 public static class MyFileTextureImageCachePatch

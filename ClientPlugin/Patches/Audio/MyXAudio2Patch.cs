@@ -8,6 +8,7 @@ using VRage.Audio;
 
 namespace ClientPlugin.Patches.Audio;
 
+[HarmonyPatchCategory("Init")]
 [HarmonyPatch(typeof(MyXAudio2))]
 // ReSharper disable once UnusedType.Global
 public static class MyXAudio2Patch

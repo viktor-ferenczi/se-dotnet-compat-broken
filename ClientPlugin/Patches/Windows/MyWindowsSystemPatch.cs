@@ -4,6 +4,7 @@ using VRage.Platform.Windows.Sys;
 
 namespace ClientPlugin.Patches.Windows;
 
+[HarmonyPatchCategory("Finish")]
 [HarmonyPatch(typeof(MyWindowsSystem))]
 public static class MyWindowsSystemPatch
 {

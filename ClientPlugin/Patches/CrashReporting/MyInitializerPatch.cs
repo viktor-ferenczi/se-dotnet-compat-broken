@@ -9,6 +9,7 @@ using ClientPlugin.Tools;
 
 namespace ClientPlugin.Patches.CrashReporting;
 
+[HarmonyPatchCategory("Init")]
 [HarmonyPatch(typeof(MyInitializer))]
 // ReSharper disable once UnusedType.Global
 public static class MyInitializerPatch

@@ -8,6 +8,7 @@ using VRage.Platform.Windows.Audio;
 
 namespace ClientPlugin.Patches.Audio;
 
+[HarmonyPatchCategory("Init")]
 [HarmonyPatch(typeof(MyPlatformAudio))]
 // ReSharper disable once UnusedType.Global
 public static class MyPlatformAudioPatch

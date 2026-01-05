@@ -8,6 +8,7 @@ using VRageMath;
 
 namespace ClientPlugin.Patches.Miscellaneous;
 
+[HarmonyPatchCategory("Init")]
 [HarmonyPatch(typeof(MyGridShape))]
 [SuppressMessage("ReSharper", "InconsistentNaming")]
 // ReSharper disable once UnusedType.Global

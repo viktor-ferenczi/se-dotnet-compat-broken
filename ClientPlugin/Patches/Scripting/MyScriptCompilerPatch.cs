@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Diagnostics.CodeAnalysis;
@@ -8,6 +8,7 @@ using VRage.Scripting;
 
 namespace ClientPlugin.Patches.Scripting;
 
+[HarmonyPatchCategory("Finish")]
 [HarmonyPatch(typeof(MyScriptCompiler))]
 [SuppressMessage("ReSharper", "InconsistentNaming")]
 // ReSharper disable once UnusedType.Global

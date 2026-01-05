@@ -3,6 +3,7 @@ using VRage.Scripting.Rewriters;
 
 namespace ClientPlugin.Patches.Scripting;
 
+[HarmonyPatchCategory("Finish")]
 [HarmonyPatch(typeof(PerfCountingRewriter))]
 // ReSharper disable once UnusedType.Global
 public static class PerfCountingRewriterPatch

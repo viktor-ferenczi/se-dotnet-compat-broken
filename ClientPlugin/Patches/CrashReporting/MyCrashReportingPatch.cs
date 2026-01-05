@@ -5,6 +5,7 @@ using VRage;
 
 namespace ClientPlugin.Patches.CrashReporting;
 
+[HarmonyPatchCategory("Finish")]
 [HarmonyPatch(typeof(MyCrashReporting))]
 [SuppressMessage("ReSharper", "InconsistentNaming")]
 public static class MyCrashReportingPatch

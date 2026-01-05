@@ -9,6 +9,7 @@ using VRage.Network;
 
 namespace ClientPlugin.Patches.Miscellaneous;
 
+[HarmonyPatchCategory("Init")]
 [HarmonyPatch(typeof(MyTypeTable))]
 [SuppressMessage("ReSharper", "InconsistentNaming")]
 public static class MyTypeTablePatch

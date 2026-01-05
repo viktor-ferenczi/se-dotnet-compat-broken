@@ -5,6 +5,7 @@ using Sandbox.Graphics.GUI;
 
 namespace ClientPlugin.Patches.CrashReporting;
 
+[HarmonyPatchCategory("Finish")]
 [HarmonyPatch(typeof(MySandboxGame))]
 [SuppressMessage("ReSharper", "InconsistentNaming")]
 public static class MySandboxGamePatch

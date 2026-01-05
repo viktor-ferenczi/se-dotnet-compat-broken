@@ -3,11 +3,11 @@
 
 using System;
 using System.Reflection;
-using HarmonyLib;
 using System.Collections.Generic;
 using ClientPlugin.Patches.ImageProcessing;
 using ClientPlugin.Patches.NullSafety;
 using ClientPlugin.Patches.Serialization;
+using HarmonyLib;
 using Mono.Cecil;
 
 // IMPORTANT: MUST NOT USE A NAMESPACE, otherwise Pulsar won't find the Preloader class! 
@@ -63,10 +63,6 @@ public static class Preloader
         // See https://learn.microsoft.com/en-us/dotnet/standard/serialization/binaryformatter-security-guide
         AppContext.SetSwitch("System.Runtime.Serialization.EnableUnsafeBinaryFormatterSerialization", true);
 
-#if DEBUG && HARMONY_DEBUG
-        Harmony.DEBUG = true;
-#endif
-
         // Fixes runtime loading the Keen version in some cases by initializing it explicitly
         Assembly.Load("System.Collections.Immutable");
         
@@ -80,7 +76,11 @@ public static class Preloader
             return dlls.Contains(targetName) ? Assembly.Load(targetName) : null;
         };
         
+#if DEBUG && HARMONY_DEBUG
+        Harmony.DEBUG = true;
+#endif
+        
         var harmony = new Harmony("DotNetCompat");
-        harmony.PatchAll(Assembly.GetExecutingAssembly());
+        harmony.PatchCategory("Finish");
     }
 }

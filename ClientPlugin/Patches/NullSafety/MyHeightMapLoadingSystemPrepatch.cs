@@ -6,6 +6,7 @@ using Mono.Cecil.Cil;
 
 namespace ClientPlugin.Patches.NullSafety;
 
+[HarmonyPatchCategory("Init")]
 [HarmonyPatch]
 public static class MyHeightMapLoadingSystemPrepatch
 {

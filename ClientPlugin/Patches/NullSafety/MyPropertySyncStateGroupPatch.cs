@@ -6,6 +6,7 @@ using VRage.Sync;
 
 namespace ClientPlugin.Patches.NullSafety;
 
+[HarmonyPatchCategory("Init")]
 [HarmonyPatch(typeof(MyPropertySyncStateGroup))]
 // ReSharper disable once UnusedType.Global
 public static class MyPropertySyncStateGroupPatch

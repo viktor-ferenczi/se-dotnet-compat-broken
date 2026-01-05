@@ -20,6 +20,7 @@ using VRage.Scripting;
 
 namespace ClientPlugin.Patches.Scripting;
 
+[HarmonyPatchCategory("Finish")]
 [HarmonyPatch(typeof(MySpaceGameDefaultIlChecker))]
 public static class MySpaceGameDefaultIlCheckerPatch
 {

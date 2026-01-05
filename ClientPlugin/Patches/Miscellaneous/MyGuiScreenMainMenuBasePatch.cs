@@ -10,6 +10,7 @@ using Sandbox.Game.Screens;
 
 namespace ClientPlugin.Patches.Miscellaneous;
 
+[HarmonyPatchCategory("Init")]
 [HarmonyPatch(typeof(MyGuiScreenMainMenuBase))]
 // ReSharper disable once UnusedType.Global
 public static class MyGuiScreenMainMenuBasePatch

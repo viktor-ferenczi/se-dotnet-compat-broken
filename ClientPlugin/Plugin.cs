@@ -1,4 +1,6 @@
-﻿using VRage.Plugins;
+﻿using System.Reflection;
+using HarmonyLib;
+using VRage.Plugins;
 
 // Set the assembly version manually if compiled by Pulsar (it won't create what was in AssemblyInfo.cs before)
 #if !DEV_BUILD
@@ -18,6 +20,8 @@ public class Plugin : IPlugin
     [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.NoInlining)]
     public void Init(object gameInstance)
     {
+        var harmony = new Harmony("DotNetCompat");
+        harmony.PatchCategory("Init");
     }
 
     public void Dispose()
