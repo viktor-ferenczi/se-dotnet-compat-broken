@@ -69,7 +69,6 @@ public static class Preloader
         // Override game DLLs with the versions added as NuGet dependency by this plugin
         string[] dlls = [
             "System.Management",
-            "System.Collections.Immutable",
         ];
         AppDomain.CurrentDomain.AssemblyResolve += (sender, args) =>
         {

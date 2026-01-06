@@ -71,6 +71,10 @@
             <HintPath>$(Bin64)\HavokWrapper.dll</HintPath>
             <Private>False</Private>
         </Reference>
+        <Reference Include="System.Collections.Immutable">
+            <HintPath>$(Bin64)\System.Collections.Immutable.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
         <Reference Include="Microsoft.CodeAnalysis">
             <HintPath>$(Bin64)\Microsoft.CodeAnalysis.dll</HintPath>
             <Private>False</Private>
@@ -217,7 +221,6 @@
             <PrivateAssets>all</PrivateAssets>
         </PackageReference>
         <PackageReference Include="Mono.Cecil" Version="0.11.6"/>
-        <PackageReference Include="System.Collections.Immutable" Version="9.0.0" />
         <PackageReference Include="System.Management" Version="4.5.0" />
     </ItemGroup>
 
