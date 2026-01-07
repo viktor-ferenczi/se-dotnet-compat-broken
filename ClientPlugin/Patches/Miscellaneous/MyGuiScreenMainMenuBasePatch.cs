@@ -7,6 +7,7 @@ using System.Runtime.InteropServices;
 using ClientPlugin.Tools;
 using HarmonyLib;
 using Sandbox.Game.Screens;
+using VRage.Utils;
 
 namespace ClientPlugin.Patches.Miscellaneous;
 
@@ -22,6 +23,14 @@ public static class MyGuiScreenMainMenuBasePatch
     {
         var il = instructions.ToList();
         il.RecordOriginalCode(patchedMethod);
+
+        if (il.Hash() == "c66ce451")
+        {
+            // FIXME: Replace with Pulsar log once it has an SDK
+            MyLog.Default.Info("DotNetCompat: DrawAppVersionTranspiler detected the Hide Version Number plugin. Skip patching the DrawAppVersion method.");
+            return il;
+        }
+        
         il.VerifyCodeHash(patchedMethod, "ae099828");
 
         // Find the index of the String.Concat call that constructs the version text
