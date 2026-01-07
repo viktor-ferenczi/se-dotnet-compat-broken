@@ -32,7 +32,7 @@ public static class MySpaceGameDefaultIlCheckerPatch
         // Replacement implementation
 
         handle.AllowNamespaceOfTypes(MyWhitelistTarget.Both, typeof(IEnumerator), typeof(HashSet<>), typeof(LinkedList<>), typeof(StringBuilder), typeof(Regex), typeof(Calendar));
-        handle.AllowNamespaceOfTypes(MyWhitelistTarget.ModApi, typeof(Enumerable), typeof(ConcurrentBag<>));
+        handle.AllowNamespaceOfTypes(MyWhitelistTarget.ModApi, typeof(Enumerable), typeof(ConcurrentBag<>), typeof(ConcurrentQueue<>));
         handle.AllowTypes(MyWhitelistTarget.Ingame, (from x in typeof(Enumerable).Assembly.GetTypes()
             where x.Namespace == "System.Linq"
             where !x.Name.StringExtensions_Contains("parallel", StringComparison.InvariantCultureIgnoreCase)
